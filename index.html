@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Appexy | Smart Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script>
+        tailwind.config = {
+            darkMode: 'class', 
+            theme: {
+                extend: {
+                    fontFamily: { serif: ['Georgia', 'serif'] }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-serif bg-white text-gray-800 dark:bg-gray-900 dark:text-gray-100 transition-colors duration-500">
+
+    <section class="bg-[url('images/hero-2-bg.4f136e2cb3334913d0ce.png')] relative bg-cover bg-center min-h-screen">
+        <div class="absolute inset-0 bg-white/60 dark:bg-black/60 backdrop-blur-sm"></div>
+        <div class="relative z-10">
+            <header class="flex items-center justify-between px-10 py-6">
+                <div class="text-2xl font-bold dark:text-white"><span class="text-blue-600">A</span>PPEXY</div>
+                <nav class="hidden md:flex gap-6 text-sm font-semibold uppercase">
+                    <a href="#" class="text-blue-600 border-b-2 border-blue-600 pb-1">Home</a>
+                    <a href="#" class="hover:text-blue-600 transition">Features</a>
+                    <a href="#" class="hover:text-blue-600 transition">Pricing</a>
+                    <a href="#" class="hover:text-blue-600 transition">Contact Us</a>
+                </nav>
+                <div class="flex items-center gap-4">
+                    <label class="inline-flex items-center cursor-pointer">
+                        <input type="checkbox" id="darkToggle" class="sr-only peer">
+                        <div class="relative w-11 h-6 bg-gray-200 rounded-full peer dark:bg-gray-700 peer-checked:after:translate-x-full peer-checked:bg-blue-600 after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all"></div>
+                    </label>
+                    <a href="#" class="px-4 py-2 bg-blue-600 text-white rounded-md hover:scale-105 transition">Sign Up</a>
+                </div>
+            </header>
+
+            <div class="flex flex-col-reverse md:flex-row items-center justify-between px-10 md:px-20 py-16">
+                <div class="max-w-xl space-y-6">
+                    <h1 class="text-4xl md:text-5xl font-bold">Manage Your Activity<br> With <span class="text-blue-600">Appexy</span></h1>
+                    <p class="text-gray-600 dark:text-gray-300 leading-relaxed">Maecenas tempus, tellus eget condimentum rhoncus quam semper libero sit amet adipiscing sem neque sed ipsum</p>
+                    <div class="flex gap-4">
+                        <a href="#" class="px-6 py-3 bg-blue-600 text-white rounded-md shadow-lg hover:-translate-y-1 transition">Get Started Today</a>
+                        <a href="#" class="px-6 py-3 border border-gray-300 rounded-md hover:bg-white dark:hover:bg-gray-800 transition">Download App</a>
+                    </div>
+                </div>
+                <img src="./hero-2-img.e00536899165fc0261f3.png" class="w-full max-w-sm mx-auto animate-float drop-shadow-2xl" alt="UI">
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 md:px-20 bg-white dark:bg-gray-950">
+        <div class="text-center mb-12">
+            <p class="text-sm text-gray-500 uppercase tracking-widest">Our Features</p>
+            <h2 class="text-3xl font-bold mt-2">Smart Solutions For Busy People</h2>
+        </div>
+        <div class="grid md:grid-cols-2 gap-10 items-center">
+            <img src="./features-1.bc7b2e31dc2030c17a64.png" class="w-full rounded-xl shadow-xl" alt="Features">
+            <div class="space-y-8">
+                <div class="flex items-start gap-4">
+                    <span class="fa-stack text-blue-600"><i class="fa-solid fa-circle fa-stack-2x"></i><i class="fa-solid fa-flag fa-stack-1x fa-inverse"></i></span>
+                    <p><span class="text-blue-600 font-semibold">The wise therefore always holds</span> in us matters to this principle</p>
+                </div>
+                <div class="flex items-start gap-4">
+                    <span class="fa-stack text-blue-600"><i class="fa-solid fa-circle fa-stack-2x"></i><i class="fa-solid fa-book fa-stack-1x fa-inverse"></i></span>
+                    <p>Sed perspiciatis omnis a <span class="text-blue-600 font-semibold">natus error accusantium</span> laudantium</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-4 max-w-7xl mx-auto text-center">
+        <h2 class="text-4xl font-bold mb-12">Pricing Plan</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="border rounded-2xl p-8 dark:bg-gray-800 dark:border-gray-700 hover:shadow-xl transition">
+                <h3 class="text-lg font-bold">Free</h3>
+                <div class="text-blue-600 text-3xl font-black my-4">$0.00<span class="text-sm font-normal text-gray-400">/Month</span></div>
+                <ul class="text-left space-y-3 mb-8">
+                    <li><i class="fas fa-check text-blue-500 mr-2"></i>3 Projects</li>
+                    <li><i class="fas fa-database text-blue-500 mr-2"></i>50GB Storage</li>
+                </ul>
+                <button class="w-full py-2 rounded-lg border border-blue-600 text-blue-600 hover:bg-blue-600 hover:text-white transition">Choose Plan</button>
+            </div>
+            <div class="relative border-2 border-blue-600 rounded-2xl p-8 dark:bg-gray-800 shadow-2xl scale-105">
+                <div class="absolute -top-3 right-4 bg-pink-600 text-white text-[10px] px-3 py-1 rounded-full font-bold">MOST POPULAR</div>
+                <h3 class="text-lg font-bold">Standard</h3>
+                <div class="text-blue-600 text-3xl font-black my-4">$29.00<span class="text-sm font-normal text-gray-400">/Month</span></div>
+                <ul class="text-left space-y-3 mb-8">
+                    <li><i class="fas fa-check text-blue-500 mr-2"></i>10 Projects</li>
+                    <li><i class="fas fa-headset text-blue-500 mr-2"></i>Free Support <span class="text-red-500 font-bold">24/7</span></li>
+                </ul>
+                <button class="w-full py-2 rounded-lg bg-blue-600 text-white hover:bg-blue-700 transition">Choose Plan</button>
+            </div>
+            <div class="border rounded-2xl p-8 dark:bg-gray-800 dark:border-gray-700 hover:shadow-xl transition">
+                <h3 class="text-lg font-bold">Enterprise</h3>
+                <div class="text-blue-600 text-3xl font-black my-4">$49.00<span class="text-sm font-normal text-gray-400">/Month</span></div>
+                <ul class="text-left space-y-3 mb-8">
+                    <li><i class="fas fa-check text-blue-500 mr-2"></i>20 Projects</li>
+                    <li><i class="fas fa-globe text-blue-500 mr-2"></i>18 Domains</li>
+                </ul>
+                <button class="w-full py-2 rounded-lg border border-blue-600 text-blue-600 hover:bg-blue-600 hover:text-white transition">Choose Plan</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-6xl mx-auto py-20 px-6 grid md:grid-cols-2 gap-10">
+        <div class="space-y-6">
+            <h3 class="text-2xl font-bold">Say Hello!</h3>
+            <p class="text-sm text-gray-500">Sed ut perspiciatis unde omnis iste natus error voluptatem accusantium</p>
+            <div class="space-y-4">
+                <p><i class="fas fa-envelope text-blue-600 mr-2"></i> wexy1@gmail.com </p>
+                <p><i class="fas fa-phone-alt text-blue-600 mr-2"></i> (+01) 1234 5678 00 </p>
+                <p><i class="fas fa-map-marker-alt text-blue-600 mr-2 text-blue-500"></i> New York Office </p>
+            </div>
+        </div>
+        <form class="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-xl border dark:border-gray-700 space-y-4">
+            <div class="grid grid-cols-2 gap-4">
+                <input type="text" placeholder="First name..." class="w-full p-3 rounded-lg border dark:bg-gray-900 dark:border-gray-700 outline-none focus:ring-2 focus:ring-blue-500 transition">
+                <input type="text" placeholder="Last name..." class="w-full p-3 rounded-lg border dark:bg-gray-900 dark:border-gray-700 outline-none focus:ring-2 focus:ring-blue-500 transition">
+            </div>
+            <textarea rows="4" placeholder="Type messages..." class="w-full p-3 rounded-lg border dark:bg-gray-900 dark:border-gray-700 outline-none focus:ring-2 focus:ring-blue-500 transition"></textarea>
+            <button class="w-full py-3 bg-pink-600 text-white font-bold rounded-xl shadow-lg hover:bg-pink-700 transition flex justify-center items-center gap-2">
+                SEND MESSAGES <i class="fas fa-paper-plane"></i>
+            </button>
+        </form>
+    </section>
+
+    <footer class="bg-gray-800 dark:bg-gray-900 text-gray-300 py-16">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-5 gap-10 text-sm">
+            <div><h2 class="text-white text-xl font-bold mb-4">WEXY</h2><p>WEXY@gmail.com</p></div>
+            <div><h4 class="text-white font-bold mb-4 uppercase">About Us</h4><ul class="space-y-2"><li>Support Center</li><li>About Us</li></ul></div>
+            <div><h4 class="text-white font-bold mb-4 uppercase">Information</h4><ul class="space-y-2"><li>Privacy Policy</li><li>Terms & Conditions</li></ul></div>
+            <div><h4 class="text-white font-bold mb-4 uppercase">My Account</h4><ul class="space-y-2"><li>Social Media</li><li>Permissions</li></ul></div>
+            <div><h4 class="text-white font-bold mb-4 uppercase">Policy</h4><ul class="space-y-2"><li>Security</li><li>Unwanted Software</li></ul></div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -118,15 +118,25 @@
                 <p><i class="fas fa-map-marker-alt text-blue-600 mr-2 text-blue-500"></i> New York Office </p>
             </div>
         </div>
-        <form class="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-xl border dark:border-gray-700 space-y-4">
+        <form id="contactForm" class="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-xl border dark:border-gray-700 space-y-4" novalidate>
             <div class="grid grid-cols-2 gap-4">
-                <input type="text" placeholder="First name..." class="w-full p-3 rounded-lg border dark:bg-gray-900 dark:border-gray-700 outline-none focus:ring-2 focus:ring-blue-500 transition">
-                <input type="text" placeholder="Last name..." class="w-full p-3 rounded-lg border dark:bg-gray-900 dark:border-gray-700 outline-none focus:ring-2 focus:ring-blue-500 transition">
+                <div>
+                    <input id="firstName" name="firstName" type="text" placeholder="First name..." class="w-full p-3 rounded-lg border dark:bg-gray-900 dark:border-gray-700 outline-none focus:ring-2 focus:ring-blue-500 transition">
+                    <span id="firstNameError" class="text-red-500 text-sm mt-1 hidden">First name is required.</span>
+                </div>
+                <div>
+                    <input id="lastName" name="lastName" type="text" placeholder="Last name..." class="w-full p-3 rounded-lg border dark:bg-gray-900 dark:border-gray-700 outline-none focus:ring-2 focus:ring-blue-500 transition">
+                    <span id="lastNameError" class="text-red-500 text-sm mt-1 hidden">Last name is required.</span>
+                </div>
             </div>
-            <textarea rows="4" placeholder="Type messages..." class="w-full p-3 rounded-lg border dark:bg-gray-900 dark:border-gray-700 outline-none focus:ring-2 focus:ring-blue-500 transition"></textarea>
-            <button class="w-full py-3 bg-pink-600 text-white font-bold rounded-xl shadow-lg hover:bg-pink-700 transition flex justify-center items-center gap-2">
+            <div>
+                <textarea id="message" name="message" rows="4" placeholder="Type messages..." class="w-full p-3 rounded-lg border dark:bg-gray-900 dark:border-gray-700 outline-none focus:ring-2 focus:ring-blue-500 transition"></textarea>
+                <span id="messageError" class="text-red-500 text-sm mt-1 hidden">Message must be at least 10 characters.</span>
+            </div>
+            <button type="submit" class="w-full py-3 bg-pink-600 text-white font-bold rounded-xl shadow-lg hover:bg-pink-700 transition flex justify-center items-center gap-2">
                 SEND MESSAGES <i class="fas fa-paper-plane"></i>
             </button>
+            <p id="formSuccess" class="text-green-500 text-sm hidden mt-2">Message sent successfully!</p>
         </form>
     </section>
 
